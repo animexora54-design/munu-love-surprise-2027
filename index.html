@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Munu 💗</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;min-height:100vh;
+font-family:Arial,sans-serif;
+color:white;
+background:radial-gradient(circle at 15% 15%,#63336f,transparent 35%),radial-gradient(circle at 85% 80%,#263d78,transparent 35%),linear-gradient(145deg,#160d27,#090d20);
+display:grid;place-items:center;
+padding:22px;
+}
+.card{
+width:min(100%,430px);
+text-align:center;padding:30px 23px;
+border:1px solid #ffffff30;
+border-radius:28px;
+background:#ffffff10;
+box-shadow:0 20px 70px #0007;
+}
+.tag{font-size:12px;letter-spacing:3px;color:#f5b9db}
+.heart{font-size:48px;animation:pulse 1.4s infinite}
+h1{font-size:42px}
+.pink{color:#ff9bc9}
+p{line-height:1.65;color:#f4eaf4}
+.btn{
+border:0;border-radius:999px;
+padding:14px 22px;margin:9px;
+font-weight:bold;font-size:15px;
+background:#ff9bc9;color:#28152b;
+cursor:pointer;
+}
+.alt{background:#ffffff18;color:white}
+.hidden{display:none}
+.note{
+margin-top:18px;padding:18px;
+border-radius:18px;background:#ffffff12;
+animation:rise .5s ease;
+}
+@keyframes pulse{50%{transform:scale(1.16)}}
+@keyframes rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<main class="card">
+<div class="tag">A LITTLE NEW YEAR SURPRISE</div>
+<div class="heart">💗</div>
+<h1>Happy New Year<br><span class="pink">Munu!</span></h1>
+
+<p>Oi Kolija, Donduri… 😌<br>
+2027 tu start houk eta special surprise-r pora.</p>
+
+<button class="btn" onclick="reveal('one')">
+Tap kor sun, Munu 💌
+</button>
+
+<section id="one" class="note hidden">
+<p><b>Mur Munu,</b><br>
+Notun bosorot dangor dangor wish nai…
+just iman bisaru je tor mukhot hasi thakok,
+mon tu bhal thakok, aru jiman situation ahok
+ami duyu ekeloge buji-suji agbarhi jau. ❤️
+</p>
+<button class="btn alt" onclick="reveal('two')">
+Aru eta ase… 👀
+</button>
+</section>
+
+<section id="two" class="note hidden">
+<p>Toi muk <b>“Hun”</b> buli matile
+mur babe heituye cutest notification. 😂💗
+<br>
+Aru moi tor <b>Kolija, Donduri</b> buli matim —
+because toi mur babe bohut special.
+</p>
+<button class="btn" onclick="reveal('three')">
+Last surprise ✨
+</button>
+</section>
+
+<section id="three" class="note hidden">
+<p><b>One small promise:</b><br>
+Perfect hobo nuwaru, but tor kotha hunim,
+respect dim, aru misunderstanding hole
+kotha pati solve koribole try korim.
+New year, new memories — together. 🫶
+</p>
+<h2 class="pink">Love you, Munu! 💞</h2>
+<p>— Tor “Hun”</p>
+</section>
+
+<p>Made with a little extra love • 2027 ✨</p>
+</main>
+
+<script>
+function reveal(id){
+const el=document.getElementById(id);
+el.classList.remove('hidden');
+el.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+</script>
+</body>
+</html>
